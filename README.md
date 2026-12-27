@@ -86,7 +86,9 @@ to `/data/rcS.local` and starts the service. Running it again updates an
 installation.
 
 To build the package yourself from a clone of this repository, run
-`tools/dist.sh`. It writes the package to `dist/`.
+`tools/dist.sh`. It writes the package to `dist/`. This fork has no releases:
+the 0.3.1 release above lacks the `/Pv/V` option and the filter for corrupted
+solar charger records, so build from the clone to get them.
 
 ## Add your devices
 
